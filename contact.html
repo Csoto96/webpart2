@@ -1,0 +1,407 @@
+<!doctype html>
+<html>
+<head>
+<link href='http://fonts.googleapis.com/css?family=Risque' rel='stylesheet' type='text/css'>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/css/bootstrap.min.css"
+rel="stylesheet">
+<link href="style.css" rel="stylesheet" type="text/css" media="screen">
+<meta charset="UTF-8">
+<title> Chris Soto</title>
+<script src="jQueryAssets/jquery-1.11.1.min.js" type="text/javascript"></script>
+<script src="jQueryAssets/jquery-ui-effects.custom.min.js" type="text/javascript"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/js/bootstrap.bundle.min.js">
+</script>
+<script type="text/javascript">
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_swapImgRestore() { //v3.0
+  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+
+function MM_findObj(n, d) { //v4.01
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_swapImage() { //v3.0
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+function MM_DW_effectPulsate(obj,method,effect,mode,times,speed)
+{
+    obj[method](effect, { mode: mode,times:times}, speed);
+}
+</script>
+</head>
+
+<body onLoad="MM_preloadImages('new rollovers/Shard_rollover.png','new rollovers/Gem_rollover.png','new rollovers/mines_rollover.png','new rollovers/Building_rollover.png','new rollovers/Sewer_rollover.png','new rollovers/Scroll_rollover.png','new rollovers/Guard_rollover.png','new rollovers/SPMe_rollover.png','new rollovers/Gir_rollover.png','Name_rollover.png')">
+<div class="container-p-5 my-5 border" id="wrapper">
+  <a name="home"></a>
+  <div class="row">
+        <div class="col-8"id="name">
+            <a href="index.html"><img src="Other/Name.png" alt="" class="responsive" id="Image10" onMouseOver="MM_swapImage('Image10','','Name_rollover.png',1)" onMouseOut="MM_swapImgRestore()"/>
+        </div>
+        <div class="row" >
+            <div class="col-6"></div>
+            <div class="col d-flex align-items-center justify-content-center">
+                <div id="taskbar-item"> <a href="portfolio.html">Portfolio</a></div>
+            </div>
+            <div class="col d-flex align-items-center justify-content-center">
+                <div id="taskbar-item"> <a href="about.html">About</a></div>
+            </div>
+            <div class="col d-flex align-items-center justify-content-center">
+                <div id="taskbar-item"> <a href="contact.html">Contact</a></div>   
+            </div>
+            <div class="col d-flex align-items-center justify-content-center">
+                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#signinModal">
+                Sign-in
+                </button>
+            </div>
+            <div class="col d-flex align-items-center justify-content-center">
+                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#signupModal">
+                Sign-up
+                </button>
+            </div>
+        </div>
+    </div>
+  <div class="row"id="about">
+      <div class="col-12">
+      <div id="taskbar-item"> <a href="https://www.facebook.com/umbarde"target="_blank">https://www.facebook.com/umbarde</a> </div>
+      </div>
+      <div class="col-12">
+      <div id="taskbar-item"> <a href="mailto:csoto550@aol.com">csoto550@aol.com</a> </div>
+      </div>
+      <div class="col">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5372.855199576418!2d-116.79982597403354!3d47.67611518260706!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5361c68f4c1ea829%3A0x83b36c7e79deb897!2sNorth%20Idaho%20College!5e0!3m2!1sen!2sus!4v1772486340447!5m2!1sen!2sus" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+  </div>
+  <div class="row">
+        <div class="col d-flex align-items-center justify-content-center">
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#termModal">
+                Terms
+            </button>
+        </div>
+        <div class="col d-flex align-items-center justify-content-center">
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#privModal">
+                Privacy
+            </button>
+        </div>
+        <div class="col d-flex align-items-center justify-content-center">
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#cookieModal">
+                Cookie
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- Modals -->
+    <div class="modal fade" id="signinModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+        <div class="modal-header">
+            <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+            <form>
+    <div class="mb-3">
+        <label for="exampleInputEmail1" class="form-label">Email address</label>
+        <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+        <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+    </div>
+    <div class="mb-3">
+        <label for="exampleInputPassword1" class="form-label">Password</label>
+        <input type="password" class="form-control" id="exampleInputPassword1">
+    </div>
+    <div class="mb-3 form-check">
+        <input type="checkbox" class="form-check-input" id="exampleCheck1">
+        <label class="form-check-label" for="exampleCheck1">Save Login</label>
+    </div>
+    <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+        </div>
+        <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            <button type="button" class="btn btn-primary">Save changes</button>
+        </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="signupModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+        <div class="modal-header">
+            <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+            <form class="row g-3">
+  <div class="col-md-6">
+    <label for="inputEmail4" class="form-label">Email</label>
+    <input type="email" class="form-control" id="inputEmail4">
+  </div>
+  <div class="col-md-6">
+    <label for="inputPassword4" class="form-label">Password</label>
+    <input type="password" class="form-control" id="inputPassword4">
+  </div>
+  <div class="col-12">
+    <label for="inputAddress" class="form-label">Address</label>
+    <input type="text" class="form-control" id="inputAddress" placeholder="1234 Main St">
+  </div>
+  <div class="col-12">
+    <label for="inputAddress2" class="form-label">Address 2</label>
+    <input type="text" class="form-control" id="inputAddress2" placeholder="Apartment, studio, or floor">
+  </div>
+  <div class="col-md-6">
+    <label for="inputCity" class="form-label">City</label>
+    <input type="text" class="form-control" id="inputCity">
+  </div>
+  <div class="col-md-4">
+    <label for="inputState" class="form-label">State</label>
+    <select id="inputState" class="form-select">
+      <option selected>Choose...</option>
+      <option>...</option>
+    </select>
+  </div>
+  <div class="col-md-2">
+    <label for="inputZip" class="form-label">Zip</label>
+    <input type="text" class="form-control" id="inputZip">
+  </div>
+  <div class="col-12">
+    <div class="form-check">
+      <input class="form-check-input" type="checkbox" id="gridCheck">
+      <label class="form-check-label" for="gridCheck">
+        Cool checkbox
+      </label>
+    </div>
+  </div>
+  <div class="col-12">
+    <button type="submit" class="btn btn-primary">Submit</button>
+  </div>
+</form>
+        </div>
+        <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            <button type="button" class="btn btn-primary">Save changes</button>
+        </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="termModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        Terms and Conditions
+
+Last Updated: March 2, 2026
+
+Welcome to chris website ("we," "our," or "us"). By accessing or using this website, you agree to be bound by the following Terms and Conditions.
+
+1. Use of the Website
+
+You agree to use this website only for lawful purposes. You may not use the website:
+
+To submit false or misleading information
+
+To upload harmful, malicious, or unlawful content
+
+To interfere with the operation or security of the website
+
+We reserve the right to restrict or terminate access to any user who violates these terms.
+
+2. User Submissions
+
+By submitting information through any form on this website, you represent that:
+
+The information provided is accurate and truthful
+
+You have the right to provide the submitted information
+
+You understand how your information may be used as described in our Privacy Policy
+
+We are not responsible for errors or omissions in user-submitted content.
+
+3. Intellectual Property
+
+All website content, including text, graphics, logos, and design, is the property of [Website Name] unless otherwise stated. You may not reproduce, distribute, or modify content without prior written permission.
+
+4. Disclaimer
+
+This website is provided "as is" without warranties of any kind. We do not guarantee uninterrupted or error-free service.
+
+5. Limitation of Liability
+
+To the fullest extent permitted by law, [Website Name] shall not be liable for any indirect, incidental, or consequential damages resulting from your use of the website.
+
+6. Changes to Terms
+
+We may update these Terms and Conditions at any time. Continued use of the website after changes constitutes acceptance of the revised terms.
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="privModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        Privacy Policy
+
+Last Updated: March 2, 2026
+
+At chris website, we respect your privacy and are committed to protecting your personal information.
+
+1. Information We Collect
+
+When you submit forms on our website, we may collect:
+
+Name
+
+Email address
+
+Phone number
+
+Mailing address
+
+Any additional information you voluntarily provide
+
+We may also automatically collect:
+
+IP address
+
+Browser type
+
+Device information
+
+Pages visited
+
+2. How We Use Your Information
+
+We may use your information to:
+
+Respond to inquiries
+
+Provide requested services
+
+Improve our website functionality
+
+Communicate updates or promotional materials (if applicable)
+
+Maintain website security
+
+3. Sharing of Information
+
+We do not sell personal information. We may share information:
+
+With service providers who help operate the website
+
+When required by law
+
+To protect our legal rights
+
+4. Data Security
+
+We implement reasonable technical and organizational measures to protect personal information. However, no system is completely secure.
+
+5. Data Retention
+
+We retain personal information only as long as necessary to fulfill the purposes described in this policy.
+
+6. Your Rights
+
+Depending on your location, you may have rights to:
+
+Access your personal information
+
+Request correction or deletion
+
+Withdraw consent for processing
+
+To exercise these rights, contact us at: privacy@[website].com
+
+7. Changes to This Policy
+
+We may update this Privacy Policy periodically. Updates will be posted on this page.
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="cookieModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        Cookie Policy
+
+Last Updated: March 2, 2026
+
+This Cookie Policy explains how chris website uses cookies and similar technologies.
+
+1. What Are Cookies?
+
+Cookies are small text files placed on your device when you visit a website. They help improve user experience and website functionality.
+
+2. Types of Cookies We Use
+Essential Cookies
+
+Required for basic website functionality, such as form submissions and page navigation.
+
+Performance Cookies
+
+Collect anonymous information about how visitors use the website to improve performance.
+
+Functional Cookies
+
+Remember user preferences, such as language settings.
+
+Analytics Cookies
+
+Used to analyze traffic and user behavior on the website.
+
+3. Managing Cookies
+
+You can control or disable cookies through your browser settings. Disabling cookies may affect website functionality.
+
+4. Third-Party Cookies
+
+We may allow third-party services (such as analytics providers) to place cookies on your device. These third parties have their own privacy policies.
+
+5. Changes to This Cookie Policy
+
+We may update this Cookie Policy at any time. Changes will be posted on this page.
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
